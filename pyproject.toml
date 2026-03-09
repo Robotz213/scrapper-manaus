@@ -1,0 +1,11 @@
+[project]
+name = "scrapper_manaus"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pandas>=3.0.1",
+    "selenium>=4.41.0",
+]

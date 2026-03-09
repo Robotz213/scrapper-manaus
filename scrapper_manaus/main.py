@@ -38,5 +38,3 @@ def main() -> None:
         )),
     )
     btn_consultar.click()
-
-    print("ok")  # noqa: T201
